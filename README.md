@@ -1,62 +1,100 @@
-![Fuad Hammam — Applied IT student and software developer](assets/profile-banner.svg)
-
-# Hi, I'm Fuad.
-
-I'm an Applied IT student at **Al-Aqsa University** with a growing interest in software development. I enjoy learning by building things, understanding how systems fit together, and turning ideas into practical projects.
-
-Right now, I'm especially interested in **modern web development, Python, and artificial intelligence**.
-
-## A little about me
-
-- 🎓 Studying Applied Information Technology.
-- 💻 Building and experimenting with web and application projects.
-- 🤖 Learning more about Python, AI, and machine learning.
-- 🎮 Exploring game development with Godot.
-- 🌱 Always trying to get a little better through practice.
-
-## Tools I use
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Web & application development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Databases & tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white)
-
-## Things I've been building
-
-- **[SocialApp](https://github.com/Odinee32/SocialApp)** — a Flutter application project.
-- **PromptForge** — a concept for an AI-powered prompt creation and improvement platform.
-- **Clinic Appointment Management System** — an academic system-design project.
-- **Godot experiments** — small steps into 3D game development with GDScript.
-
-Some of these are learning projects and concepts; I'll add direct repository links as I publish and document more of my work.
-
-## GitHub activity
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Odinee32&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github" alt="Fuad's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Odinee32&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+<img src="assets/profile-banner.svg" alt="Fuad Hammam — Software Developer" width="100%" />
+
+<br/>
+
+<a href="https://github.com/Odinee32">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=680&lines=Applied+IT+Student;Software+Development+Enthusiast;Exploring+Artificial+Intelligence;Building+Projects+and+Learning+Every+Day" alt="Typing introduction" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Odinee32?tab=followers"><img src="https://img.shields.io/github/followers/Odinee32?label=Followers&style=flat-square&color=1e3a8a&labelColor=0f172a&logo=github" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=Odinee32&style=flat-square&color=2563eb&label=Profile+views" alt="Profile views" />
+
 </div>
 
 ---
 
-I'm still learning, and that's part of the process. Thanks for stopping by.
+<h2><img src="https://img.icons8.com/ios/50/60a5fa/user-male-circle.png" width="22" height="22" alt="" /> About Me</h2>
 
-**Learn something. Build something. Repeat.**
+I'm **Fuad Hammam**, an Applied IT student at **Al-Aqsa University** with a strong interest in software development and emerging technologies. I enjoy understanding how things work, experimenting with new tools, and turning ideas into practical projects.
+
+- Currently building my foundations in **software engineering and application development**.
+- Exploring **Python, Artificial Intelligence, and Machine Learning**.
+- Working with modern web technologies and Flutter.
+- Interested in game development and interactive experiences with Godot.
+
+<h2><img src="https://img.icons8.com/ios/50/60a5fa/code.png" width="22" height="22" alt="" /> Tech Stack</h2>
+
+<p><strong>Languages</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,dart" alt="Python, JavaScript, TypeScript and Dart" />
+</p>
+
+<p><strong>Web & App Development</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,nextjs,nodejs,flutter" alt="HTML, CSS, Next.js, Node.js and Flutter" />
+</p>
+
+<p><strong>Databases & Developer Tools</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,vscode" alt="PostgreSQL, Supabase, Prisma, Git, GitHub and VS Code" />
+</p>
+
+<p><strong>Game Development</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=godot" alt="Godot Engine" />
+</p>
+
+<h2><img src="https://img.icons8.com/ios/50/60a5fa/briefcase.png" width="22" height="22" alt="" /> Selected Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong><a href="https://github.com/Odinee32/SocialApp">SocialApp</a></strong><br/>
+      A Flutter application project. See the repository for its current implementation and details.
+    </td>
+    <td width="50%">
+      <strong>PromptForge</strong><br/>
+      An AI prompt-intelligence platform concept focused on creating, improving, and evaluating prompts.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Clinic Appointment Management System</strong><br/>
+      An academic system-design project for organizing clinic appointments and workflows.
+    </td>
+    <td width="50%">
+      <strong>Godot Game Experiments</strong><br/>
+      Personal learning experiments with 3D game development and GDScript.
+    </td>
+  </tr>
+</table>
+
+<h2><img src="https://img.icons8.com/ios/50/60a5fa/combo-chart.png" width="22" height="22" alt="" /> GitHub Statistics</h2>
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Odinee32&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Odinee32&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <br/><br/>
+  <img width="82%" src="https://streak-stats.demolab.com?user=Odinee32&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<h2><img src="https://img.icons8.com/ios/50/60a5fa/goal.png" width="22" height="22" alt="" /> Current Focus</h2>
+
+- Strengthening software engineering fundamentals.
+- Improving Python skills and exploring AI/ML.
+- Building complete projects with clear documentation.
+- Practicing problem-solving through hands-on development.
+
+---
+
+<div align="center">
+
+**Learn continuously. Build thoughtfully. Keep improving.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=110&section=footer" alt="Blue gradient footer" width="100%" />
+
+</div>

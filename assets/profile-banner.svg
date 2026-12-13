@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Fuad Hammam — Software Developer</title>
+  <desc id="desc">A minimal midnight-blue banner with a blue-violet gradient, subtle grid, and clean editorial typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.58" stop-color="#111c32"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="90" r="180" fill="#2563eb" opacity=".10"/>
+  <circle cx="1080" cy="260" r="145" fill="#8b5cf6" opacity=".10"/>
+  <path d="M72 66H1128" stroke="#64748b" stroke-opacity=".35"/>
+  <rect x="72" y="105" width="5" height="112" rx="2.5" fill="url(#accent)"/>
+  <text x="101" y="157" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="1.5">FUAD HAMMAM</text>
+  <text x="104" y="198" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="21" letter-spacing=".5">Applied IT student · Software development</text>
+  <text x="104" y="245" fill="#93c5fd" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2">LEARN  /  BUILD  /  IMPROVE</text>
+  <text x="1128" y="294" text-anchor="end" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="13">GITHUB.COM/ODINEE32</text>
+  <path d="M72 282H1128" stroke="#64748b" stroke-opacity=".35"/>
+</svg>
